@@ -286,12 +286,6 @@ The dataset is downloaded from Kaggle automatically, which needs a Kaggle accoun
 
 ---
 
-## Acknowledgement
-
-The cleaning rules, the Kneedle elbow, the 95%-space stability check and the two-year spend framing follow ideas documented in the README of [nadiagul01/customer-segmentation](https://github.com/nadiagul01/customer-segmentation). The code in this project was written separately.
-
----
-
 ## Author
 
 **Hira Nawaz**
