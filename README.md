@@ -230,7 +230,7 @@ Most customers have a positive silhouette. Only a small share of the Deal-Driven
 Premium Loyalists sit at the top right. Budget-Conscious Browsers sit at the bottom left.
 
 ### Campaign response by persona
-![Campaign response](figures/png/fig8.pngg)
+![Campaign response](figures/png/fig8.png)
 
 The last-campaign response follows the spend order: highest for Premium Loyalists, lowest for Budget-Conscious Browsers. These outcomes were not used to form the clusters.
 
