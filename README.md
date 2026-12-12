@@ -199,38 +199,38 @@ Elbow at K = 3 in both spaces. Final **silhouette at K = 3: 0.384**. **ARI 3-D v
 Each figure is shown below. The PNG copies are in `figures/`, and the notebook also saves a PDF of each one.
 
 ### Explained variance (PCA)
-![PCA explained variance](figures/fig01_pca_explained_variance.png)
+![PCA explained variance](figures/png/fig1.png)
 
 The 3 components used for clustering keep 56.7% of the variance. The 95% line is reached only at 15 components.
 
 ### PCA loadings
-![PCA loadings](figures/fig02_pca_loadings.png)
+![PCA loadings](figures/png/fig2.png)
 
 PC1 is driven by spending and income, PC2 by teenagers at home and deal purchases, and PC3 by education and tenure.
 
 ### Elbow and silhouette in both spaces
-![Elbow and silhouette](figures/fig03_elbow_and_silhouette_both_spaces.png)
+![Elbow and silhouette](figures/png/fig3.png)
 
 The elbow is at K = 3 in both the 3-D and the 95% space. The silhouette is highest at K = 2, which the notebook reports.
 
 ### Per-customer silhouette
-![Silhouette per sample](figures/fig04_silhouette_per_sample.png)
+![Silhouette per sample](figures/png/fig4.png)
 
 Most customers have a positive silhouette. Only a small share of the Deal-Driven group sits near the boundary.
 
 ### Clusters in PCA space (2-D)
-![Clusters in PCA 2-D](figures/fig05_clusters_pca_2d.png)
+![Clusters in PCA 2-D](figures/png/fig5.png)
 
 ### Clusters in PCA space (3-D)
-![Clusters in PCA 3-D](figures/fig06_clusters_pca_3d.png)
+![Clusters in PCA 3-D](figures/png/fig6.png)
 
 ### Personas: income versus two-year spend
-![Personas](figures/fig07_personas_income_vs_spend.png)
+![Personas](figures/png/fig7.png)
 
 Premium Loyalists sit at the top right. Budget-Conscious Browsers sit at the bottom left.
 
 ### Campaign response by persona
-![Campaign response](figures/fig08_campaign_response_by_persona.png)
+![Campaign response](figures/png/fig8.pngg)
 
 The last-campaign response follows the spend order: highest for Premium Loyalists, lowest for Budget-Conscious Browsers. These outcomes were not used to form the clusters.
 
