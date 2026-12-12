@@ -1,0 +1,4 @@
+Cluster,Age,Income,Education,Partnered,Kidhome,Teenhome,TenureDays,Recency,MntWines,MntFruits,MntMeatProducts,MntFishProducts,MntSweetProducts,MntGoldProds,NumDealsPurchases,NumWebPurchases,NumCatalogPurchases,NumStorePurchases,NumWebVisitsMonth,CampaignsAccepted
+0,1.01,1.43,0.99,0.97,0.11,0.47,0.98,0.99,1.88,2.42,2.43,2.46,2.43,1.7,0.57,1.28,2.08,1.46,0.56,2.09
+1,0.92,0.63,0.94,1.0,1.87,0.83,0.87,0.99,0.09,0.15,0.11,0.14,0.15,0.28,0.81,0.45,0.16,0.51,1.22,0.27
+2,1.09,1.05,1.09,1.02,0.77,1.75,1.19,1.03,1.3,0.68,0.72,0.65,0.67,1.23,1.69,1.44,1.01,1.18,1.16,0.86

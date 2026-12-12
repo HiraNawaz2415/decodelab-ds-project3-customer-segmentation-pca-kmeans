@@ -1,0 +1,8 @@
+Rule,Removed,Remaining
+1. Drop constant columns,0,2240
+"2. Invalid marital status (Absurd, YOLO)",4,2236
+3. Duplicate customers under two IDs,183,2053
+4. Missing income (dropped if < 5%),24,2029
+5. Age over 100 (impossible birth years),3,2026
+6. Income outliers (above Q3 + 3 x IQR),1,2025
+Final customers,215,2025
