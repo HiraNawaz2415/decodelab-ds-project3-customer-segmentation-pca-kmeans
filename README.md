@@ -200,14 +200,14 @@ All figures are saved as PDFs in `figures/` when the notebook runs.
 
 | File | Content |
 |---|---|
-| `fig01_pca_explained_variance.pdf` | Explained and cumulative variance, with the 95% line |
-| `fig02_pca_loadings.pdf` | Feature loadings on the three components |
-| `fig03_elbow_and_silhouette_both_spaces.pdf` | Elbow and silhouette curves in both spaces |
-| `fig04_silhouette_per_sample.pdf` | Per-customer silhouette plot |
-| `fig05_clusters_pca_2d.pdf` | Clusters in PC1–PC2 and PC1–PC3 |
-| `fig06_clusters_pca_3d.pdf` | Clusters in 3-D PCA space |
-| `fig07_personas_income_vs_spend.pdf` | Personas on income and two-year spend |
-| `fig08_campaign_response_by_persona.pdf` | Last-campaign response by persona |
+| `figures/fig01_pca_explained_variance.pdf` | Explained and cumulative variance, with the 95% line |
+| `figures/fig02_pca_loadings.pdf` | Feature loadings on the three components |
+| `figures/fig03_elbow_and_silhouette_both_spaces.pdf` | Elbow and silhouette curves in both spaces |
+| `figures/fig04_silhouette_per_sample.pdf` | Per-customer silhouette plot |
+| `figures/fig05_clusters_pca_2d.pdf` | Clusters in PC1–PC2 and PC1–PC3 |
+| `figures/fig06_clusters_pca_3d.pdf` | Clusters in 3-D PCA space |
+| `figures/fig07_personas_income_vs_spend.pdf` | Personas on income and two-year spend |
+| `figures/fig08_campaign_response_by_persona.pdf` | Last-campaign response by persona |
 
 ---
 
